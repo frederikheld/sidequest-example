@@ -1,0 +1,20 @@
+{
+  "name": "job-runner",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "rm -rf dist/ && tsc --project tsconfig.json",
+    "start": "node --env-file=.env dist/index.js"
+  },
+  "author": "Frederik S. Held <kontakt@frederikheld.de> (https://frederikheld.de/)",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@sidequest/postgres-backend": "^1.6.0",
+    "sidequest": "^1.6.0",
+    "sidequest-jobs": "file:../sidequest-jobs"
+  }
+}

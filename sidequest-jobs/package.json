@@ -1,0 +1,21 @@
+{
+  "name": "sidequest-jobs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "rm -rf dist/ && tsc --project tsconfig.json"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "types": "dist/index.d.ts",
+  "author": "Frederik S. Held <kontakt@frederikheld.de> (https://frederikheld.de/)",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "sidequest": "^1.6.0"
+  }
+}
